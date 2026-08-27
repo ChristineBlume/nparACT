@@ -5,6 +5,13 @@ The nparACT package
 
 ## News
 
+### Unreleased
+
+#### Bug fixes
+
+- Fixed cutoff filtering in the base and flexible analysis functions,
+  including their loop variants.
+
 ### nparACT 0.9.1 (2025-15-12)
 
 #### Changes

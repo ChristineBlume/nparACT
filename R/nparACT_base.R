@@ -80,7 +80,7 @@ function (name, SR, cutoff = 1, plot = T, fulldays = T){
   ## ------------------------------------------
 
   ## ---- Filtering, Cutoff for classification as movement
-  nparACT_auxfunctions1$nparACT_filt(data, a, cutoff)
+  data <- nparACT_auxfunctions1$nparACT_filt(data, a, cutoff)
   ## ------------------------------------------
 
   ## ---- Calculate average for each minute (needed if SR != 1/60)
