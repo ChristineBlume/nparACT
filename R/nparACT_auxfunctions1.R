@@ -32,6 +32,7 @@ nparACT_auxfunctions1 <- list(
         data$activity[k] <- 0
       }
     }
+    return(data)
   },
 
   nparACT_minaverage = function(b, data_min){
